@@ -8,6 +8,8 @@ Ich mache eine Ausbildung zum Fachinformatiker für Systemintegration und baue W
 
 <a href="https://github.com/indextorben/cmdfind"><img src="assets/card-cmdfind.svg" alt="cmdfind: Findet Terminal-Befehle aus natürlicher Sprache. CLI-Tool in TypeScript." width="100%"></a>
 
+<a href="https://github.com/indextorben/Wabe"><img src="assets/card-wabe.svg" alt="Wabe: Fenster auf dem Mac per Tastenkürzel anordnen. macOS-App in Swift, in Entwicklung." width="100%"></a>
+
 ## Weitere Projekte
 
 - **[Finance-Manager](https://github.com/indextorben/Finance-Manager)**: lokale Finanzverwaltung mit Node.js, PostgreSQL und Docker.
