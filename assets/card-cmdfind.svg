@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="128" viewBox="0 0 800 128" role="img" aria-labelledby="t d">
+  <title id="t">cmdfind</title>
+  <desc id="d">Findet Terminal-Befehle aus natürlicher Sprache. CLI-Tool · TypeScript</desc>
+  <style>
+    :root { --bg:#f6f8fa; --line:#d0d7de; --fg:#1f2328; --mute:#59636e; --acc:#0e7490; }
+    @media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --line:#30363d; --fg:#e6edf3; --mute:#9198a1; --acc:#22d3ee; } }
+    text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0.5" y="0.5" width="799" height="127" rx="12" fill="var(--bg)" stroke="var(--line)"/>
+  <rect x="0" y="28" width="4" height="72" rx="2" fill="var(--acc)"/>
+  <text x="36" y="52" font-size="28" font-weight="700" fill="var(--fg)">cmdfind</text>
+  <text x="36" y="84" font-size="18" fill="var(--mute)">Findet Terminal-Befehle aus natürlicher Sprache.</text>
+  <text x="36" y="108" font-size="14" font-weight="600" fill="var(--acc)">CLI-Tool · TypeScript</text>
+  <text x="764" y="72" font-size="30" text-anchor="end" fill="var(--acc)">→</text>
+</svg>
